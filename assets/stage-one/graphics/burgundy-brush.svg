@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280">
+  <defs>
+    <linearGradient id="pigment" x2="1" y2="0">
+      <stop stop-color="#631E32" stop-opacity=".04"/>
+      <stop offset=".18" stop-color="#631E32" stop-opacity=".52"/>
+      <stop offset=".61" stop-color="#631E32"/>
+      <stop offset=".85" stop-color="#631E32" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#631E32" stop-opacity=".16"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#pigment)">
+    <path d="M22 248C141 175 253 127 402 84c84-24 173-43 295-62-38 17-44 24-19 25l48-5c-19 10-53 20-60 28-4 5 17 4 35 0-22 12-55 19-62 28-2 2 7 4 17 5-28 9-65 17-83 26s-2 7 16 6C438 170 244 189 89 248c40-22 89-47 119-57-67 16-122 35-186 57Z" opacity=".8"/>
+    <path d="M64 209C251 109 414 77 635 27L743 9C536 64 345 94 64 209Z" opacity=".44"/>
+    <path d="M96 191C235 102 454 51 660 20l-56 13C415 74 280 105 96 191Z" opacity=".5"/>
+    <path d="M153 171c141-64 253-87 430-126l103-17C491 78 313 103 153 171Z" opacity=".66"/>
+    <path d="M17 239c166-93 344-145 568-189l123-20-81 19C400 96 227 144 17 239Z" opacity=".42"/>
+    <path d="M3 262c158-75 275-109 402-146 99-29 209-53 350-70-154 28-237 52-347 83C252 174 158 192 3 262Z" opacity=".67"/>
+    <path d="M39 267c182-76 339-114 493-152l171-33c-187 51-422 104-664 185Z" opacity=".46"/>
+    <path d="M119 253c163-66 293-88 454-129l81-17c-190 51-365 94-535 146Z" opacity=".46"/>
+    <path d="M173 229c137-52 278-79 458-117l-53 16c-150 34-287 66-405 101Z" opacity=".34"/>
+    <path d="M13 250c210-104 418-155 641-202l-29 8C403 104 204 165 13 250Z" opacity=".36"/>
+  </g>
+  <g fill="none" stroke="#f4efe7" stroke-linecap="round">
+    <path d="M142 206c161-73 315-109 468-141m-400 127c145-54 310-99 483-131m-455 142c128-46 217-63 332-92" stroke-width="1.1" opacity=".31"/>
+    <path d="M113 227c89-40 163-66 246-93m101-49c70-19 166-42 241-51m-334 123c68-21 118-31 187-49" stroke-width="1.8" opacity=".25"/>
+  </g>
+</svg>
